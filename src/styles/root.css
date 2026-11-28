@@ -17,6 +17,7 @@
   --color-border: #d9d0e6;
   --color-accent: #663399;
   --color-accent-soft: #e4d9f4;
+  --color-accent-strong: #52297a;
   --color-focus: var(--color-accent);
   --color-selection: color-mix(in srgb, var(--color-accent) 18%, var(--color-bg));
 
@@ -64,6 +65,11 @@
   --touch-target: 2.75rem;
   --bottom-bar-height: 3.5rem;
 
+  /* Header wordmark: the signature image (viewBox 227.7 x 166.7), taller from
+     768px (see the media query below) */
+  --signature-height: 4rem;
+  --signature-ratio: 227.7 / 166.7;
+
   /* Text-led pages (curriculum, contacts): narrower column than the gallery,
      a left column for timeline years and contact labels, and the bio portrait */
   --max-width-text: 52rem;
@@ -71,8 +77,13 @@
   --portrait-max-width: 20rem;
   --portrait-max-width-narrow: 14rem;
 
+  /* Link in bio page: one narrow column and a round portrait */
+  --max-width-linkinbio: 28rem;
+  --avatar-size: 7rem;
+
   /* Shape and lines */
   --radius-sm: 2px;
+  --radius-round: 50%;
   --border-hairline: 1px solid var(--color-border);
   --focus-ring-width: 2px;
 
@@ -105,6 +116,13 @@
 
   /* Breakpoints: 480 / 768 / 1024 (custom properties cannot be used in media
      queries, so these are the only widths media queries may use) */
+}
+
+/* Wider screens: a larger signature in the header */
+@media (min-width: 768px) {
+  :root {
+    --signature-height: 5rem;
+  }
 }
 
 /* Stronger lines and secondary text when the user asks for more contrast */
