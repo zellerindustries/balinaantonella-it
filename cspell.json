@@ -6,6 +6,7 @@
   "ignorePaths": ["dist/**", "node_modules/**", "src/scripts/**"],
   "words": [
     "googlebot",
+    "linkinbio",
     "Nãgele",
     "Macellum",
     "Aoki",

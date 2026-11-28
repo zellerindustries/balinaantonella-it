@@ -42,6 +42,10 @@
     content: '\f5c1';
   }
 
+  .icon.instagram::before {
+    content: '\f437';
+  }
+
   .icon.linkedin::before {
     content: '\f472';
   }

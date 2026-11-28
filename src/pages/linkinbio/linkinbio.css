@@ -1,0 +1,114 @@
+/* Link in bio: a single centred column for the Instagram bio link. This
+   stylesheet is linked by linkinbio.html only, after the site bundle, and
+   uses the same layer so the tokens and cascade stay shared. */
+@layer components {
+  /* One narrow column, centred; the page has no nav, so a thumb has a
+     short list of big targets and nothing else. */
+  .linkinbio {
+    justify-items: center;
+    gap: var(--spacing-xl);
+  }
+
+  .linkinbio-profile,
+  .linkinbio-links {
+    inline-size: min(100%, var(--max-width-linkinbio));
+  }
+
+  /* Profile: round portrait, the label, then the name with its hairline. */
+  .linkinbio-profile {
+    display: grid;
+    justify-items: center;
+    gap: var(--spacing-sm);
+    text-align: center;
+  }
+
+  .linkinbio-avatar {
+    inline-size: var(--avatar-size);
+    block-size: var(--avatar-size);
+    border-radius: var(--radius-round);
+    background-color: var(--color-surface);
+    object-fit: cover;
+    object-position: 50% 20%;
+  }
+
+  .linkinbio-profile h1 {
+    font-size: var(--font-size-xl);
+  }
+
+  .linkinbio-profile h1::after {
+    margin-inline: auto;
+  }
+
+  /* Link list: stacked buttons with a clear gap between neighbours. */
+  .linkinbio-links ul {
+    display: grid;
+    gap: var(--spacing-sm);
+    list-style: none;
+  }
+
+  /* Button: icon and label on one row, outline style by default, at least
+     as tall as the touch target. */
+  .linkinbio-link {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    min-block-size: var(--touch-target);
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border: 1px solid var(--color-accent);
+    border-radius: var(--radius-sm);
+    color: var(--color-text);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-ui);
+    text-decoration: none;
+    transition: background-color var(--transition-base);
+  }
+
+  .linkinbio-link .icon {
+    flex: none;
+    color: var(--color-accent);
+    font-size: var(--font-size-md);
+    line-height: 1;
+  }
+
+  /* Primary: the one filled button, for the main action. */
+  .linkinbio-link.primary {
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+  }
+
+  .linkinbio-link.primary .icon {
+    color: inherit;
+  }
+
+  /* Pressed: the same tint as hover, so a tap answers at once. */
+  .linkinbio-link:active {
+    background-color: var(--color-accent-soft);
+  }
+
+  .linkinbio-link.primary:active {
+    background-color: var(--color-accent-strong);
+  }
+
+  @media (hover: hover) {
+    .linkinbio-link:hover {
+      background-color: var(--color-accent-soft);
+    }
+
+    .linkinbio-link.primary:hover {
+      background-color: var(--color-accent-strong);
+    }
+  }
+
+  /* No nav bar on this page, so the footer needs no room for one. */
+  .linkinbio-footer {
+    padding-block-end: var(--spacing-xl);
+  }
+
+  /* Forced colours drop fills: keep a system border on every button. */
+  @media (forced-colors: active) {
+    .linkinbio-link {
+      border-color: ButtonText;
+    }
+  }
+}

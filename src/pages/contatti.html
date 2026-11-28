@@ -7,11 +7,11 @@
       http-equiv="Content-Security-Policy"
       content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
     />
-    <title>Antonella Balina | Contatti</title>
+    <title>__SITE_NAME__ | Contatti</title>
 
     <meta
       name="description"
-      content="Come contattare la scultrice Antonella Balina: email, telefono e profili social."
+      content="Come contattare la scultrice __SITE_NAME__: email, telefono e profili social."
     />
     <meta name="robots" content="__ROBOTS__" />
     <link rel="canonical" href="__SITE_URL__/contatti.html" />
@@ -19,19 +19,19 @@
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="it_IT" />
     <meta property="og:site_name" content="__SITE_NAME__" />
-    <meta property="og:title" content="Antonella Balina | Contatti" />
+    <meta property="og:title" content="__SITE_NAME__ | Contatti" />
     <meta
       property="og:description"
-      content="Come contattare la scultrice Antonella Balina: email, telefono e profili social."
+      content="Come contattare la scultrice __SITE_NAME__: email, telefono e profili social."
     />
     <meta property="og:url" content="__SITE_URL__/contatti.html" />
     <meta property="og:image" content="__SITE_URL__/assets/works/01-full.webp" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Antonella Balina | Contatti" />
+    <meta name="twitter:title" content="__SITE_NAME__ | Contatti" />
     <meta
       name="twitter:description"
-      content="Come contattare la scultrice Antonella Balina: email, telefono e profili social."
+      content="Come contattare la scultrice __SITE_NAME__: email, telefono e profili social."
     />
     <meta name="twitter:image" content="__SITE_URL__/assets/works/01-full.webp" />
 
@@ -57,7 +57,7 @@
   <body>
     <a class="skip-link" href="#main">Vai al contenuto</a>
     <header class="site-header">
-      <a class="site-name" href="/">Antonella Balina</a>
+      <a class="site-name" href="/"><span class="visually-hidden">__SITE_NAME__</span></a>
       <nav aria-label="Navigazione principale">
         <ul>
           <li>
@@ -99,17 +99,25 @@
         </li>
         <li class="contact social">
           <span class="contact-label"
+            ><i class="icon instagram" aria-hidden="true"></i>Instagram</span
+          >
+          <a class="contact-value" href="__INSTAGRAM_URL__" rel="noopener noreferrer"
+            >__INSTAGRAM_HANDLE__</a
+          >
+        </li>
+        <li class="contact social">
+          <span class="contact-label"
             ><i class="icon linkedin" aria-hidden="true"></i>LinkedIn</span
           >
           <a class="contact-value" href="__LINKEDIN_URL__" rel="noopener noreferrer"
-            >Antonella Balina</a
+            >__SITE_NAME__</a
           >
         </li>
       </ul>
     </main>
 
     <footer class="site-footer">
-      <p>&copy; 2026 Antonella Balina. Tutti i diritti riservati.</p>
+      <p>&copy; 2026 __SITE_NAME__. Tutti i diritti riservati.</p>
     </footer>
   </body>
 </html>

@@ -3,7 +3,14 @@ import path from 'node:path';
 
 // Markers that must be gone before the site goes live. The fake contact URLs
 // carry no visible marker, so they are listed on their own.
-const markers = ['[PLACEHOLDER]', 'example.it', 'linkedin.com/in/example', '+390000000000'];
+const markers = [
+  '[PLACEHOLDER]',
+  'example.it',
+  'instagram.com/example',
+  '@example',
+  'linkedin.com/in/example',
+  '+390000000000',
+];
 // A build-time token (__SITE_URL__ and the like) left in the output means
 // output.replace in minimaz.config.json has no entry for it.
 const unresolvedTokenPattern = /__[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)*__/g;
