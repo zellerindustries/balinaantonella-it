@@ -16,7 +16,7 @@
     "replace": {
       "__SITE_URL__": "https://balinaantonella.it",
       "__SITE_NAME__": "Antonella Balina",
-      "__ROBOTS__": "noindex,nofollow",
+      "__ROBOTS__": "index,follow",
       "__EMAIL__": "info@balinaantonella.it",
       "__PHONE_DISPLAY__": "+39 379 24 09 307",
       "__PHONE_TEL__": "+393792409307",
