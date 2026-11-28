@@ -13,17 +13,32 @@
     border-block-end: var(--border-hairline);
   }
 
-  /* Wordmark: the artist's name set in the heading serif. */
+  /* Wordmark: the artist's signature, an SVG used as a mask over a text-coloured
+     fill. The name stays in the link as visually hidden text. The mask sits on
+     a pseudo-element so it cannot clip the link's own focus ring. */
   .site-name {
-    display: inline-flex;
-    align-items: center;
-    min-block-size: var(--touch-target);
-    font-family: var(--font-heading);
-    font-size: var(--font-size-md);
-    font-weight: var(--font-weight-medium);
-    letter-spacing: var(--letter-spacing-heading);
-    line-height: var(--line-height-ui);
+    position: relative;
+    display: block;
+    block-size: var(--signature-height);
+    min-inline-size: var(--touch-target);
+    aspect-ratio: var(--signature-ratio);
     text-decoration: none;
+  }
+
+  .site-name::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: var(--color-text);
+    mask: url('/signature.svg') center / contain no-repeat;
+  }
+
+  /* Forced colors drop background colours, which would hide the masked fill. */
+  @media (forced-colors: active) {
+    .site-name::before {
+      background-color: CanvasText;
+      forced-color-adjust: none;
+    }
   }
 
   /* Phone bar: docked to the bottom edge, three equal items, icon over label.

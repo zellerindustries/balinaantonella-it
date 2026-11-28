@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <title>__SITE_NAME__ | Link in bio</title>
+
+    <meta
+      name="description"
+      content="Tutti i link di __SITE_NAME__, scultrice: opere, curriculum, contatti e profili social in un unico posto."
+    />
+    <meta name="robots" content="__ROBOTS__" />
+    <link rel="canonical" href="__SITE_URL__/linkinbio.html" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:site_name" content="__SITE_NAME__" />
+    <meta property="og:title" content="__SITE_NAME__ | Link in bio" />
+    <meta
+      property="og:description"
+      content="Tutti i link di __SITE_NAME__, scultrice: opere, curriculum, contatti e profili social in un unico posto."
+    />
+    <meta property="og:url" content="__SITE_URL__/linkinbio.html" />
+    <meta property="og:image" content="__SITE_URL__/assets/works/01-full.webp" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="__SITE_NAME__ | Link in bio" />
+    <meta
+      name="twitter:description"
+      content="Tutti i link di __SITE_NAME__, scultrice: opere, curriculum, contatti e profili social in un unico posto."
+    />
+    <meta name="twitter:image" content="__SITE_URL__/assets/works/01-full.webp" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "__SITE_URL__/linkinbio.html",
+        "name": "__SITE_NAME__ | Link in bio",
+        "inLanguage": "it-IT",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "__SITE_NAME__",
+          "jobTitle": "Scultrice",
+          "url": "__SITE_URL__/",
+          "image": "__SITE_URL__/assets/portrait.webp",
+          "sameAs": ["__INSTAGRAM_URL__", "__LINKEDIN_URL__"]
+        }
+      }
+    </script>
+
+    <meta name="theme-color" content="#f8f6fb" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link
+      rel="preload"
+      href="/fonts/figtree.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href="/fonts/besley.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/linkinbio/linkinbio.css" />
+  </head>
+  <body>
+    <main id="main" class="linkinbio">
+      <header class="linkinbio-profile">
+        <img
+          class="linkinbio-avatar"
+          src="/assets/portrait.webp"
+          alt="__SITE_NAME__ nel suo laboratorio"
+          width="900"
+          height="1200"
+        />
+        <p class="eyebrow">Scultrice</p>
+        <h1>__SITE_NAME__</h1>
+      </header>
+
+      <section class="linkinbio-links" aria-labelledby="work-title">
+        <h2 id="work-title" class="visually-hidden">Il mio lavoro</h2>
+        <ul role="list">
+          <li>
+            <a class="linkinbio-link primary" href="/">
+              <i class="icon images" aria-hidden="true"></i>
+              <span>Guarda le opere</span>
+            </a>
+          </li>
+          <li>
+            <a class="linkinbio-link" href="/curriculum.html">
+              <i class="icon person" aria-hidden="true"></i>
+              <span>Curriculum</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="linkinbio-links" aria-labelledby="contact-title">
+        <h2 id="contact-title" class="visually-hidden">Contatti e social</h2>
+        <ul role="list">
+          <li>
+            <a
+              class="linkinbio-link"
+              href="__INSTAGRAM_URL__"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="icon instagram" aria-hidden="true"></i>
+              <span>Instagram</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="linkinbio-link"
+              href="__LINKEDIN_URL__"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="icon linkedin" aria-hidden="true"></i>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li>
+            <a class="linkinbio-link" href="mailto:__EMAIL__">
+              <i class="icon envelope" aria-hidden="true"></i>
+              <span>Scrivimi una email</span>
+            </a>
+          </li>
+          <li>
+            <a class="linkinbio-link" href="tel:__PHONE_TEL__">
+              <i class="icon telephone" aria-hidden="true"></i>
+              <span>Chiamami</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer linkinbio-footer">
+      <p>&copy; 2026 __SITE_NAME__. Tutti i diritti riservati.</p>
+    </footer>
+  </body>
+</html>
